@@ -1,0 +1,9 @@
+1
+00:00:00,000 --> 00:00:03,000
+大家好，欢迎回来。
+Hi everyone, welcome back.
+
+2
+00:00:03,000 --> 00:00:06,000
+今天我们来学做双语字幕。
+Today we'll make bilingual subtitles.
